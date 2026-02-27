@@ -1,0 +1,35 @@
+### Test Direct Plugin - Echo Request Body (No Backend)
+POST http://localhost:8888/gw/direct/com.malinghan.marpc.demo.api.UserService
+Content-Type: application/json
+
+{
+  "service": "com.malinghan.marpc.demo.api.UserService",
+  "methodSign": "findById@1_int",
+  "args": [100]
+}
+
+###
+
+### Test Direct Plugin - Forward to Backend
+POST http://localhost:8888/gw/direct/com.malinghan.marpc.demo.api.UserService?backend=http://httpbin.org/post
+Content-Type: application/json
+
+{
+  "service": "com.malinghan.marpc.demo.api.UserService",
+  "methodSign": "findById@1_int",
+  "args": [100]
+}
+
+###
+
+### Test MaRpc Plugin (requires MaRegistry running)
+POST http://localhost:8888/gw/marpc/com.malinghan.marpc.demo.api.UserService
+Content-Type: application/json
+
+{
+  "service": "com.malinghan.marpc.demo.api.UserService",
+  "methodSign": "findById@1_int",
+  "args": [100]
+}
+
+###

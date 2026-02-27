@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: magateway
+
+server:
+  port: 8888
+
+maregistry:
+  servers: http://localhost:8484
