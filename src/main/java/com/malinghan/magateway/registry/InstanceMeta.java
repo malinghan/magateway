@@ -49,11 +49,14 @@ public class InstanceMeta {
      * @return URL string (e.g., http://localhost:8080/api)
      */
     public String toUrl() {
+        String ctx = (context != null && !context.isEmpty())
+            ? (context.startsWith("/") ? context : "/" + context)
+            : "";
         return String.format("%s://%s:%d%s",
             schema != null ? schema : "http",
             host,
             port,
-            context != null ? context : "");
+            ctx);
     }
 
     /**

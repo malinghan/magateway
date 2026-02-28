@@ -1,0 +1,1 @@
+{"version":259,"createTime":1772253219445,"registry":{"test-service":[{"scheme":"http","host":"httpbin.org","port":80,"context":"post","parameters":{}}]},"versions":{"test-service":3},"timestamps":{},"empty":false}

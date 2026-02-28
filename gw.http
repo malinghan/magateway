@@ -33,3 +33,14 @@ Content-Type: application/json
 }
 
 ###
+
+### Test MaRpc Plugin - Simple Test
+POST http://localhost:8888/gw/marpc/test-service
+Content-Type: application/json
+
+{
+  "test": "hello",
+  "timestamp": 1234567890
+}
+
+###

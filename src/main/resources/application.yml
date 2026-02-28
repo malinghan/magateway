@@ -6,4 +6,6 @@ server:
   port: 8888
 
 maregistry:
-  servers: http://localhost:8484
+  client:
+    server-urls:
+      - http://localhost:8484
